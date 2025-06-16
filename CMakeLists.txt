@@ -3,4 +3,17 @@ find_package(Zephyr REQUIRED HINTS $ENV{ZEPHYR_BASE})
 
 project(LIs2dh_accl)
 
-target_sources(app PRIVATE src/main.c)
+# target_sources(app PRIVATE src/main.c)
+
+# Add source files
+target_sources(app
+  PRIVATE
+  src/main.c
+  src/LIS3DH/lis3dh.c
+)
+
+# Add include directory so you can use #include "lis3dh.h"
+target_include_directories(app
+  PRIVATE
+  src/LIS3DH
+)
