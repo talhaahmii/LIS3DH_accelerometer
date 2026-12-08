@@ -49,10 +49,3 @@ Temp raw: 4
 ## 🤝 Contributing
 
 Pull requests and issues are welcome! Feel free to fork this repo, improve it, and submit your changes.
-
-
-Let me know if you'd like:
-- A GitHub Actions CI workflow
-- A markdown badge (build status, license, etc.)
-- To convert this to a reusable Zephyr module (`zephyr/module.yml` style)
-```
